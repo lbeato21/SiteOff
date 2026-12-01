@@ -1,0 +1,18 @@
+{
+  "name": "mytec-site-off",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test:layout": "node tests/layout.spec.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.4.13"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  }
+}
